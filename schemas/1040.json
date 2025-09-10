@@ -1,0 +1,42 @@
+{
+  "name": "Form 1040",
+  "document_type": "1040",
+  "description": "Schema for extracting data from Form 1040 tax returns",
+  "fields": {
+    "taxpayer_name": {
+      "type": "string",
+      "required": true,
+      "description": "Full name of the taxpayer"
+    },
+    "filing_status": {
+      "type": "string",
+      "required": true,
+      "description": "Filing status of the taxpayer"
+    },
+    "wages_salaries_tips": {
+      "type": "number",
+      "required": true,
+      "description": "Wages, salaries, tips"
+    },
+    "total_income": {
+      "type": "number",
+      "required": true,
+      "description": "Total income"
+    },
+    "adjusted_gross_income": {
+      "type": "number",
+      "required": true,
+      "description": "Adjusted gross income"
+    },
+    "taxable_income": {
+      "type": "number",
+      "required": true,
+      "description": "Taxable income"
+    },
+    "total_tax": {
+      "type": "number",
+      "required": true,
+      "description": "Total tax"
+    }
+  }
+}
